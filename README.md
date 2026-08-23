@@ -4,6 +4,8 @@ DataWise is a browser-based data analysis workspace that turns a CSV or Excel sp
 
 All analysis runs in the browser. DataWise does not require an account, API, database, or server-side data pipeline.
 
+https://datawise-ecru.vercel.app/
+
 ## Features
 
 - Upload `.csv`, `.xls`, and `.xlsx` files.
